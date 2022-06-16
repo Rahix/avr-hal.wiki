@@ -5,6 +5,7 @@ if you don't have rust installed, please [install rust](https://rustup.rs/) firs
 * if you are going to use msys2, please add `C:\msys64\usr\bin` and `C:\msys64\mingw64\bin` to your `PATH`.
 [guide changing `PATH`(written by java)](https://www.java.com/en/download/help/path.html)
 * you can follow linux guide using wsl, serial may not work
+* this guide is written assuming you use package manager like **pacman by msys2** or **scoop**
 
 # Installing `avr-gcc`
 `avr-gcc` is toolchain required to build binary targeting avr
