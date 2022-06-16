@@ -24,7 +24,7 @@ this package is usually named [`avr-gcc`](https://pkgs.org/search/?q=avr-gcc) or
 # Installing `ravedude`
 `cargo install ravedude`
 
-note that you can still build your project without `ravdude`
+note that you can still build your project without `ravedude`
 
 ## Installing `avrdude`
 `avrdude` is required by `ravedude`
