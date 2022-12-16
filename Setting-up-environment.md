@@ -21,6 +21,12 @@ this package is usually named [`avr-gcc`](https://pkgs.org/search/?q=avr-gcc) or
 ### scoop
 `scoop install avr-gcc`
 
+## MacOS
+```
+brew tap osx-cross/avr
+brew install avr-gcc # take a lot of time
+```
+
 # Installing `ravedude`
 `cargo install ravedude`
 
@@ -38,3 +44,6 @@ this package is usually named [`avrdude`](https://pkgs.org/search/?q=avrdude)
 `pacman -S mingw-w64-x86_64-avrdude`
 #### scoop
 `scoop install avrdude`
+
+### MacOS
+`brew install avrdude`
