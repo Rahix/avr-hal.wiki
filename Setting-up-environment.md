@@ -1,5 +1,5 @@
 This page doesn't guide you to setup rust.
-if you don't have rust installed, please [install rust](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip) first
+if you don't have rust installed, please [install rust](https://rustup.rs/) first
 
 ### notes for Windows
 * if you are going to use msys2, please add `C:\msys64\usr\bin` and `C:\msys64\mingw64\bin` to your `PATH`.
