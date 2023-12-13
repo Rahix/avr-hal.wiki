@@ -15,6 +15,11 @@ Many linux distribution provides this package through its official repository
 this package is usually named [`avr-gcc`](https://pkgs.org/search/?q=avr-gcc) or [`gcc-avr`](https://pkgs.org/search/?q=gcc-avr)
 
 ## Windows
+### Windows 10 & newer (winget)
+```
+winget install ZakKemble.avr-gcc
+```
+
 ### msys2
 `pacman -S mingw-w64-x86_64-avr-gcc`
 
@@ -40,6 +45,10 @@ Many linux distribution provides this package through its official repository
 this package is usually named [`avrdude`](https://pkgs.org/search/?q=avrdude)
 
 ### Windows
+### Windows 10 & newer (winget)
+```
+winget install AVRDudes.AVRDUDE
+```
 #### msys2
 `pacman -S mingw-w64-x86_64-avrdude`
 #### scoop
